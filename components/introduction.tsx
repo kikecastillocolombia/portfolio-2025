@@ -44,20 +44,6 @@ const Introduction = () => {
                         (Página desarrollada con Next.js)
                     </p>
 
-                    <div className="flex items-center justify-center gap-3 md:justify-start md:gap-10">
-                        <a
-                            href="/portfolio"
-                            className="px-3 py-2 my-2 transition-all border-2 cursor-pointer text-md w-fit rounded-xl hover:shadow-xl hover:shadow-white/50"
-                        >
-                            Ver proyectos
-                        </a>
-                        <a
-                            href="https://www.linkedin.com/in/joseenriquecastillo/"
-                            className="px-3 py-2 my-5 transition-all border-2 cursor-pointer text-md w-fit text-secondary border-secondary rounded-xl hover:shadow-xl hover:shadow-secondary"
-                        >
-                            Contacta conmigo
-                        </a>
-                    </div>
                 </div>
             </div>
         </div>
